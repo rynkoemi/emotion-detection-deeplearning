@@ -1,0 +1,9 @@
+streamlit==1.31.0
+tensorflow==2.15.0
+librosa==0.10.1
+soundfile==0.12.1
+scikit-learn==1.4.0
+numpy==1.26.3
+matplotlib==3.8.2
+audio-recorder-streamlit==0.0.8
+sounddevice==0.4.6
